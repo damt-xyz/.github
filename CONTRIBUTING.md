@@ -23,6 +23,17 @@ If you are an AI coding agent or automated assistant preparing an issue, patch, 
    - Do **not** paste large original code patches directly into Issue comments. If you have a non-trivial code fix, open a **Pull Request** so tests run and the CLA check can record the contributor's sign-off cleanly.
 4. **Stay scoped and privacy-first:** Keep PRs focused on one fix or feature, run the repository's test suite before opening the PR, and never introduce silent telemetry, ad SDKs, or unexpected network calls.
 
+## Commit Author
+
+- **Maintainers, and AI agents or automated tools working for them:** commit as `damt.xyz and contributors <contact@damt.xyz>` in every `damt-xyz` repository. Set it once in each clone:
+  ```
+  git config user.name "damt.xyz and contributors"
+  git config user.email "contact@damt.xyz"
+  ```
+- Check it with `git config user.email` before the first commit. Never commit with a private or made-up address: the author line is public and stays in the history.
+- **Outside contributors:** keep your own name and email, so your work is credited to you and the CLA check can recognize you.
+- For help with an app, the address is still `support@damt.xyz`.
+
 ## Reporting Bugs
 
 When opening an Issue, please include:
