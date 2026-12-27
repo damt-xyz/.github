@@ -25,14 +25,20 @@ If you are an AI coding agent or automated assistant preparing an issue, patch, 
 
 ## Commit Author
 
-- **Maintainers, and AI agents or automated tools working for them:** commit as `damt.xyz and contributors <contact@damt.xyz>` in every `damt-xyz` repository. Set it once in each clone:
+- **Maintainers, and AI agents or automated tools working for them:** commit as `damt.xyz and contributors <dev@damt.xyz>` in every `damt-xyz` repository. Set it once in each clone:
   ```
   git config user.name "damt.xyz and contributors"
-  git config user.email "contact@damt.xyz"
+  git config user.email "dev@damt.xyz"
   ```
 - Check it with `git config user.email` before the first commit. Never commit with a private or made-up address: the author line is public and stays in the history.
 - **Outside contributors:** keep your own name and email, so your work is credited to you and the CLA check can recognize you.
-- For help with an app, the address is still `support@damt.xyz`.
+
+## Contact
+
+- **Development:** `dev@damt.xyz` for questions about the code, builds, pull requests, or the CLA, in any `damt-xyz` project.
+- **Security problems:** email `dev@damt.xyz` privately. Please do not open a public Issue for them.
+- **Help with an app:** `support@damt.xyz`.
+- **Everything else:** `contact@damt.xyz`.
 
 ## Reporting Bugs
 
